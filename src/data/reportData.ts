@@ -74,16 +74,16 @@ export const CAMPAIGN_META = {
   campaignType: '最高成效廣告活動 (Performance Max)',
   campaignId: '24630986119',
   status: '已暫停',
-  dailyBudget: '$150.00',
+  dailyBudget: 'NT$150.00',
   scheduleRange: '2026年12月12日 – 2026年12月15日',
-  dataRange: '2026年12月10日 – 2026年12月12日',
+  dataRange: '2026年12月10日 – 2026年12月14日',
   peakDate: '2026年12月12日（週六）',
   metrics: {
-    impressions: 1526,
-    clicks: 101,
-    ctr: '6.62%',
-    cost: '$357.94',
-    avgCpc: '$3.54',
+    impressions: 1524,
+    clicks: 97,
+    ctr: '6.36%',
+    cost: 'NT$314',
+    avgCpc: 'NT$3.24',
   },
 };
 
@@ -93,9 +93,9 @@ export const SCREENSHOT_ASSETS: ScreenshotAsset[] = [
     figNumber: 'Fig. 1',
     title: 'Google Ads 廣告活動核心成效指標與趨勢圖',
     caption:
-      '統計區間 2026年12月10日 – 12月12日：累計曝光 1,526 次、點擊 101 次（CTR 6.62%）、總費用 $357.94、平均單次點擊出價 $3.54。',
-    src: '/assets/aistudio/_______2026.12.10-2026.12.12__efa3b81d.png',
-    alt: 'Google Ads 成效圖表顯示曝光 1,526、點擊 101、費用 $357.94、平均單次點擊出價 $3.54',
+      '統計區間 2026年12月10日 – 12月14日：累計點擊 97 次、曝光 1,524 次（CTR 6.36%）、平均單次點擊出價 NT$3.24、總費用 NT$314。',
+    src: '/assets/aistudio/_____2026.12.10-2026.12.14__4c233c26.png',
+    alt: 'Google Ads 成效圖表顯示點擊 97、曝光 1,524、平均單次點擊出價 NT$3.24、費用 NT$314',
   },
 ];
 

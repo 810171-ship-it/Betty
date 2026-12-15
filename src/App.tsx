@@ -117,7 +117,7 @@ export default function App() {
               <span aria-hidden="true">/</span>
               <span>4 項說明滿編（64–70 半形字）</span>
               <span aria-hidden="true">/</span>
-              <span>實測點閱率 6.62%</span>
+              <span>實測點閱率 {CAMPAIGN_META.metrics.ctr}</span>
             </div>
 
             <button
