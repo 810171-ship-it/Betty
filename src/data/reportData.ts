@@ -76,7 +76,7 @@ export const CAMPAIGN_META = {
   status: '已暫停',
   dailyBudget: 'NT$150.00',
   scheduleRange: '2026年12月12日 – 2026年12月15日',
-  dataRange: '2026年12月10日 – 2026年12月14日',
+  dataRange: '2026年12月12日（上午12時 – 下午11時）',
   peakDate: '2026年12月12日（週六）',
   metrics: {
     impressions: 1524,
@@ -91,11 +91,11 @@ export const SCREENSHOT_ASSETS: ScreenshotAsset[] = [
   {
     id: 'overview-chart',
     figNumber: 'Fig. 1',
-    title: 'Google Ads 廣告活動核心成效指標與趨勢圖',
+    title: 'Google Ads 廣告活動單日成效指標與時段趨勢圖',
     caption:
-      '統計區間 2026年12月10日 – 12月14日：累計點擊 97 次、曝光 1,524 次（CTR 6.36%）、平均單次點擊出價 NT$3.24、總費用 NT$314。',
-    src: '/assets/aistudio/_____2026.12.10-2026.12.14__4c233c26.png',
-    alt: 'Google Ads 成效圖表顯示點擊 97、曝光 1,524、平均單次點擊出價 NT$3.24、費用 NT$314',
+      '統計日期 2026年12月12日（上午12時 – 下午11時）：單日累計點擊 97 次、曝光 1,524 次（CTR 6.36%）、平均單次點擊出價 NT$3.24、總費用 NT$314。',
+    src: '/assets/aistudio/_____2026.12.12__dadd7960.png',
+    alt: 'Google Ads 2026年12月12日成效圖表顯示點擊 97、曝光 1,524、平均單次點擊出價 NT$3.24、費用 NT$314',
   },
 ];
 
